@@ -124,6 +124,7 @@ Keep admin access limited to trusted accounts. Database access is governed by th
 │   ├── schema.sql          # Database schema, policies, functions, and seed data
 │   ├── catalog-fill.sql    # Additional catalogue seed/update script
 │   ├── cart-permissions-fix.sql
+│   ├── profiles-permissions-fix.sql
 │   └── shopping-fixes.sql  # Shopping and order policy/function updates
 ├── .env.example            # Required client-side environment variable names
 ├── index.html
@@ -161,6 +162,8 @@ The main schema uses these tables:
 The schema enables row-level security and defines policies for public catalogue reads, customer-owned data, and admin operations. Product images use the `product-images` storage bucket.
 
 The SQL scripts are intended for Supabase. Review them before applying any changes to a database that already contains data. `schema.sql` is the primary setup script; the other scripts provide catalogue updates and targeted shopping-policy/function updates.
+
+If Supabase reports `permission denied for table profiles`, run [`supabase/profiles-permissions-fix.sql`](./supabase/profiles-permissions-fix.sql) in the Supabase SQL Editor. It restores the `authenticated` role's table privileges without disabling row-level security.
 
 ## Deployment
 
