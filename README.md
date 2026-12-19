@@ -4,7 +4,6 @@ StoreSync is a responsive e-commerce storefront and inventory management applica
 
 - **Live site:** https://storesync-rosy.vercel.app/
 - **GitHub:** https://github.com/nihaanjum2508-source/storesync
-- **Reference repository:** https://github.com/nihaanjum2508-source/kodebitx-web-week-1
 
 ## Features
 
