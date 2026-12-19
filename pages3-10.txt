@@ -1,57 +1,0 @@
-WEEK 8 -- E-COMMERCE DEMO SCREENS
-
-Sample Screen 1 of 8: Customer-facing storefront and featured products
-
-Reference only: students may create their own visual design, but all required functionality and workflows must be implemented.
-
-InternEzy IT Solution | Full Stack Web Development Batch  Page 3
-WEEK 8 -- E-COMMERCE DEMO SCREENS
-
-Sample Screen 2 of 8: Product catalogue with search, category and sorting filters
-
-Reference only: students may create their own visual design, but all required functionality and workflows must be implemented.
-
-InternEzy IT Solution | Full Stack Web Development Batch  Page 4
-WEEK 8 -- E-COMMERCE DEMO SCREENS
-
-Sample Screen 3 of 8: Product details, ratings, stock and add-to-cart action
-
-Reference only: students may create their own visual design, but all required functionality and workflows must be implemented.
-
-InternEzy IT Solution | Full Stack Web Development Batch  Page 5
-WEEK 8 -- E-COMMERCE DEMO SCREENS
-
-Sample Screen 4 of 8: Shopping cart with quantity and order summary
-
-Reference only: students may create their own visual design, but all required functionality and workflows must be implemented.
-
-InternEzy IT Solution | Full Stack Web Development Batch  Page 6
-WEEK 8 -- E-COMMERCE DEMO SCREENS
-
-Sample Screen 5 of 8: Checkout form and order confirmation flow
-
-Reference only: students may create their own visual design, but all required functionality and workflows must be implemented.
-
-InternEzy IT Solution | Full Stack Web Development Batch  Page 7
-WEEK 8 -- E-COMMERCE DEMO SCREENS
-
-Sample Screen 6 of 8: Order history and delivery status tracking
-
-Reference only: students may create their own visual design, but all required functionality and workflows must be implemented.
-
-InternEzy IT Solution | Full Stack Web Development Batch  Page 8
-WEEK 8 -- E-COMMERCE DEMO SCREENS
-
-Sample Screen 7 of 8: Admin dashboard with sales and stock overview
-
-Reference only: students may create their own visual design, but all required functionality and workflows must be implemented.
-
-InternEzy IT Solution | Full Stack Web Development Batch  Page 9
-WEEK 8 -- E-COMMERCE DEMO SCREENS
-
-Sample Screen 8 of 8: Inventory table for product and stock management
-
-Reference only: students may create their own visual design, but all required functionality and workflows must be implemented.
-
-InternEzy IT Solution | Full Stack Web Development Batch  Page 10
-
